@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+frontend/dist/
+
+# Go
+backend/api
+
+# Env
+.env
+.env.*
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Docker
+mysql_data/
+
+# Logs
+*.log
